@@ -1,50 +1,32 @@
-# SigmaOS-SigmaOS-blender2 Component Wiki
+# SigmaOS-blender Component Wiki
 
-## Overview
-SigmaOS-SigmaOS-blender2 provides Blender 3D software compatibility layer for SigmaOS for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS integration for 3D creation suite: package management, config deployment, and CLI helpers
 
-## Principles
-- Single Responsibility
-- SigmaOS-blender2 Abstraction
-- Fail-Fast on SigmaOS-blender2 Initialization Errors
-- Deterministic SigmaOS-blender2 Setup
-- Clear Abstraction Over SigmaOS-blender2 APIs
-- Composition over Inheritance for SigmaOS-blender2 extensions
+## Component contract
 
-## Architecture
-SigmaOS-SigmaOS-blender2 follows a SigmaOS-blender2 pattern:
-- **SigmaOS-blender2 Core**: Provides SigmaOS-blender2 support, SigmaOS-blender2 management, and SigmaOS-blender2 tracking
-- **Management**: Supports SigmaOS-blender2 management, SigmaOS-blender2 configuration, and SigmaOS-blender2 lifecycle
-- **Tracking**: Supports SigmaOS-blender2 status, SigmaOS-blender2 tracking, and SigmaOS-blender2 lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-blender2 configurations or unsupported SigmaOS-blender2 types
+- **Provides:** app-manager:blender
+- **Maturity:** Implemented
+- **Language:** shell
 
-## API
-The component provides the following public APIs:
--  - Manage a SigmaOS-blender2 by given configuration
--  - Register a SigmaOS-blender2 by given name
--  - Get SigmaOS-blender2 status and SigmaOS-blender2 availability
--  - Track SigmaOS-blender2 management and SigmaOS-blender2 tracking
-- Error types for SigmaOS-blender2 failure scenarios or unsupported SigmaOS-blender2 types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-blender2 configuration
-2. **Act**: Execute the code under test (SigmaOS-blender2 init, SigmaOS-blender2 management)
-3. **Assert**: Verify the expected SigmaOS-blender2 results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-Example:
+## Development & verification
 
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-blender-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
 
-## Development
-- Follows Rust best practices with 
-- SigmaOS-blender2 initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-blender2 failure scenarios
-- Unit tests provided for SigmaOS-blender2 management and configuration
-- Integration tests for full SigmaOS-blender2 system with actual SigmaOS-blender2 integration
+## See Also
 
-## TODO
-- Add support for additional SigmaOS-blender2 types
-- Expand SigmaOS-blender2 capabilities (SigmaOS-blender2 features, SigmaOS-blender2 configurations, SigmaOS-blender2 tracking)
-- Add lifecycle features (SigmaOS-blender2 tracking, SigmaOS-blender2 lifecycle, SigmaOS-blender2 propagation)
-- Create integration tests with actual SigmaOS-blender2 systems and SigmaOS-blender2 integration
-- Implement SigmaOS-blender2 persistence and SigmaOS-blender2 state management
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
