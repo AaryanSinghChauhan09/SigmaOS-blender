@@ -1,6 +1,6 @@
 ---
 name: sigmaos-blender-maintenance
-description: Maintain SigmaOS-blender (system): SigmaOS integration for 3D creation suite: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-blender (system): SigmaOS integration for 3D creation suite: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-blender Maintenance & Parity Skill
