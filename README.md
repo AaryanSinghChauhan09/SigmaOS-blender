@@ -28,5 +28,5 @@ sigmaos-blender remove    # remove package (see script for exact behavior)
 
 ## See Also
 
-- [SigmaOS-craft-3d](../SigmaOS-craft-3d/README.md) — 3D creation launcher
-- [SigmaOS-creative-tools-complete](../SigmaOS-creative-tools-complete/README.md) — creative suite bundle
+- [SigmaOS-craft-3d](https://github.com/AaryanSinghChauhan09/SigmaOS-craft-3d) — 3D creation launcher
+- [SigmaOS-creative-tools-complete](https://github.com/AaryanSinghChauhan09/SigmaOS-creative-tools-complete) — creative suite bundle
