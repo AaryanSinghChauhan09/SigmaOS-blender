@@ -4,7 +4,7 @@ SigmaOS integration for 3D creation suite: package management, config deployment
 
 ## Component contract
 
-- **Provides:** app-manager:blender
+- **Provides:** `app-manager:blender`
 - **Maturity:** Implemented
 - **Language:** shell
 
