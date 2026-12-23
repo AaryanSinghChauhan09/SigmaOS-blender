@@ -26,6 +26,11 @@ sigmaos-blender remove    # remove package (see script for exact behavior)
 ./test.sh
 ```
 
+## What's next
+
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS-craft-3d](https://github.com/AaryanSinghChauhan09/SigmaOS-craft-3d) — 3D creation launcher
