@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-blender (system, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-blender (system, Shell).
 ---
 
 # SigmaOS-blender — Debian & Linux Mint Parity Skill
