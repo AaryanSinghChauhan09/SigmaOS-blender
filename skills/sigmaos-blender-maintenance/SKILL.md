@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-blender` code, tests, manifests, or d
 |-------|-------|
 | **Name** | `SigmaOS-blender` |
 | **Kebab** | `blender` |
-| **Description** | SigmaOS integration for 3D creation suite: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for 3D creation suite: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

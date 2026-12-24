@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS integration for 3D creation suite: package management, config deployment, and CLI helpers.
+- **Description:** Integration for 3D creation suite: package management, config deployment, and CLI helpers.
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `SigmaOS-blender` · Version `0.1.0` · Kind `app_integration` · Category `Application`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

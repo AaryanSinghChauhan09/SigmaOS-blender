@@ -1,10 +1,10 @@
 # SigmaOS-blender
 
-SigmaOS integration for 3D creation suite: package management, config deployment, and CLI helpers.
+Integration for 3D creation suite: package management, config deployment, and CLI helpers.
 
 ## Overview
 
-`SigmaOS-blender` — SigmaOS integration for 3D creation suite: package management, config deployment, and CLI helpers. It follows the fleet-wide
+`SigmaOS-blender` — Integration for 3D creation suite: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 
